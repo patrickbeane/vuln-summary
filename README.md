@@ -1,5 +1,5 @@
 ## 🔒 Vulnerability Summary
 
 <!-- vuln-summary-start -->
-_Last scan: 2026-12-28_<br><br>Critical: 0<br>High: 19<br>Medium: 77<br>Low: 18<br><br>Total: 114
+_Last scan: 2026-12-30_<br><br>Critical: 0<br>High: 19<br>Medium: 73<br>Low: 18<br><br>Total: 110
 <!-- vuln-summary-end -->
